@@ -46,7 +46,7 @@ mainly the coding was not so difficult because we actually learnt these language
  Wikipedia and the NASA Goddard website for the small technical details alongside the NCERT Physics Textbook (Class11 - Projectile Motion)
  Do enjoy adjusting different variables to see the results change!
  
-# (Original source code was written in python and then converted to JAVA with the help of AI so that I can run it using github itself)
+(Original source code was written in python and then converted to JAVA with the help of AI so that I can run it using github itself)
 
  # Streamlit Version (Coded in Python) is also available!
  
